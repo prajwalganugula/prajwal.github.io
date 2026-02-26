@@ -78,11 +78,10 @@
               </div>
               <ul>
                 <li>
-                  Built production RAG-based systems with Kafka and Airflow pipelines serving
-                  1,200+ underwriters with monitored data quality.
+                  Owned a production ML ranking service in Python and C++, exposing gRPC/REST APIs used across internal workflows and increasing straight-through processing of low-risk claims by 18%.
                 </li>
                 <li>
-                  Designed multi-agent LLM workflows that reduced manual review time by 25%.
+                  Designed and operated batch and online ML pipelines using Airflow, Spark, and Redis, adding metrics, alerts, and SLOs to maintain latency and error budgets during peak traffic.
                 </li>
               </ul>
             </article>
@@ -96,12 +95,10 @@
               </div>
               <ul>
                 <li>
-                  Built recommendation and ranking models over 100K+ research articles,
-                  improving click-through by 23%.
+                  Built and deployed recommendation and retrieval services over 100K+ documents, integrating PyTorch models behind APIs and improving click-through rate by 23% via online experiments.
                 </li>
                 <li>
-                  Shipped ML-powered search and discovery features with APIs, unit tests,
-                  and dashboards for iteration.
+                  Developed evaluation and experimentation pipelines with dashboards and A/B testing to iterate on ranking quality, feature changes, and user engagement signals.
                 </li>
               </ul>
             </article>
@@ -115,14 +112,10 @@
               </div>
               <ul>
                 <li>
-                  Optimized LLMs for Edge SoCs using QLoRA and INT8 quantization, achieving
-                  sub-100ms on-device chat.
+                  Optimized on-device LLM inference pipelines for Edge SoCs using FlashAttention, QLoRA, and INT8 quantization, achieving sub-100ms latency under strict memory and power constraints
                 </li>
                 <li>
-                  Built the AI eraser pipeline with Edge-SAM selection and diffusion inpainting.
-                </li>
-                <li>
-                  Compressed Stable Diffusion UNet by 50%, delivering 8x faster synthesis.
+                  Delivered production mobile ML features by compressing Stable Diffusion models via distillation and pruning, reducing model size by 50% and accelerating inference by 8x.
                 </li>
               </ul>
             </article>
@@ -136,7 +129,7 @@
               <div class="item__header">
                 <div>
                   <h3>Arizona State University</h3>
-                  <p>M.S. in Computer Science | GPA 4.0/4.0</p>
+                  <p>M.S. in Computer Science</p>
                 </div>
                 <span>Aug 2024 - May 2026</span>
               </div>
@@ -145,7 +138,7 @@
               <div class="item__header">
                 <div>
                   <h3>Indian Institute of Technology, Hyderabad</h3>
-                  <p>B.Tech in Computer Science and Engineering | GPA 8.5/10</p>
+                  <p>B.Tech in Computer Science and Engineering</p>
                 </div>
                 <span>Jul 2018 - May 2022</span>
               </div>
@@ -290,13 +283,13 @@
             <article>
               <div class="item__header">
                 <div>
-                  <h3>Feature Store and ML Experimentation Platform</h3>
+                  <h3>Feature Store & ML Experimentation Platform</h3>
                   <p>Aug 2024 - Nov 2024</p>
                 </div>
               </div>
               <ul>
-                <li>Versioned feature store with validation checks for online and offline use.</li>
-                <li>Experiment service for ML A/B testing with reusable Airflow jobs.</li>
+                <li>Built a shared feature store on PostgreSQL and Redis with versioned schemas and validation, enabling consistent online and offline features across ML services.</li>
+                <li>Developed an experimentation service exposing Python APIs and reusable Airflow jobs, allowing teams to launch ML A/B tests with minimal integration overhead.</li>
               </ul>
               <div class="project-links">
                 <a
@@ -318,13 +311,13 @@
             <article>
               <div class="item__header">
                 <div>
-                  <h3>Deployment Management Dashboard</h3>
+                  <h3>Personalized Feed Ranking System</h3>
                   <p>Mar 2025 - May 2025</p>
                 </div>
               </div>
               <ul>
-                <li>React and TypeScript interface backed by APIs to visualize deployments.</li>
-                <li>Validation and automated tests to protect rollout workflows.</li>
+                <li>Implemented a two-tower ranking model with user and item embeddings and sampled softmax, improving NDCG@10 by 12% over a logistic-regression baseline.</li>
+                <li>Served models via Python/gRPC services with Redis feature caching and offline training jobs, integrating with an A/B framework to measure engagement impact</li>
               </ul>
             </article>
           </div>
